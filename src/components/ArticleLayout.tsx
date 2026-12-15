@@ -90,11 +90,8 @@ export default function ArticleLayout({
           itemListElement: article.products.map((p, idx) => ({
             "@type": "ListItem",
             position: idx + 1,
-            item: {
-              "@type": "Product",
-              name: p.name,
-              description: p.bestFor,
-            },
+            name: p.name,
+            description: p.bestFor,
           })),
         }
       : null;
