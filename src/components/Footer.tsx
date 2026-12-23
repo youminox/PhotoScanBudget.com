@@ -62,6 +62,11 @@ export default function Footer() {
             </h3>
             <ul className="mt-3 space-y-2 text-sm text-[#c6d1cb]">
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+                  Site Owner
+                </Link>
+              </li>
+              <li>
                 <Link href="/privacy-policy/" className="hover:text-white">
                   Privacy Policy
                 </Link>
@@ -92,8 +97,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-[#264d3d] pt-6 text-xs text-[#9cb0a6] sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Owned by{" "}
-            {LEGAL_OWNER.name}, {LEGAL_OWNER.location}.
+            © {new Date().getFullYear()} {SITE_DOMAIN} — This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#9cb0a6]/60 underline-offset-2 hover:text-[#fdf1eb]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . ({LEGAL_OWNER.location})
           </p>
           <p>
             Contact:{" "}
